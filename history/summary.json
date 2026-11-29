@@ -5,7 +5,7 @@
     "icon": "https://icons.duckduckgo.com/ip3/brianalabs.com.ico",
     "slug": "brianalabs-com",
     "status": "down",
-    "uptime": "47.08%",
+    "uptime": "47.05%",
     "uptimeDay": "0.00%",
     "uptimeWeek": "0.00%",
     "uptimeMonth": "0.00%",
@@ -16,7 +16,8 @@
     "timeMonth": 0,
     "timeYear": 0,
     "dailyMinutesDown": {
-      "2026-11-28": 358,
+      "2026-11-29": 311,
+      "2026-11-28": 1440,
       "2026-11-27": 1440,
       "2026-11-26": 1440,
       "2026-11-25": 1440,
@@ -379,8 +380,7 @@
       "2025-12-03": 1440,
       "2025-12-02": 1440,
       "2025-12-01": 1440,
-      "2025-11-30": 1440,
-      "2025-11-29": 1440
+      "2025-11-30": 1440
     }
   },
   {
@@ -389,7 +389,7 @@
     "icon": "https://icons.duckduckgo.com/ip3/api.brianalabs.com.ico",
     "slug": "api-brianalabs-com",
     "status": "down",
-    "uptime": "47.07%",
+    "uptime": "47.05%",
     "uptimeDay": "0.00%",
     "uptimeWeek": "0.00%",
     "uptimeMonth": "0.00%",
@@ -400,7 +400,8 @@
     "timeMonth": 0,
     "timeYear": 0,
     "dailyMinutesDown": {
-      "2026-11-28": 358,
+      "2026-11-29": 311,
+      "2026-11-28": 1440,
       "2026-11-27": 1440,
       "2026-11-26": 1440,
       "2026-11-25": 1440,
@@ -763,8 +764,7 @@
       "2025-12-03": 1440,
       "2025-12-02": 1440,
       "2025-12-01": 1440,
-      "2025-11-30": 1440,
-      "2025-11-29": 1440
+      "2025-11-30": 1440
     }
   },
   {
@@ -778,11 +778,11 @@
     "uptimeWeek": "100.00%",
     "uptimeMonth": "99.51%",
     "uptimeYear": "99.75%",
-    "time": 1248,
-    "timeDay": 864,
-    "timeWeek": 948,
-    "timeMonth": 1019,
-    "timeYear": 1196,
+    "time": 1247,
+    "timeDay": 992,
+    "timeWeek": 946,
+    "timeMonth": 1003,
+    "timeYear": 1195,
     "dailyMinutesDown": {
       "2025-12-31": 270,
       "2026-04-12": 296,
@@ -804,10 +804,10 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.72%",
     "time": 972,
-    "timeDay": 1058,
-    "timeWeek": 1061,
-    "timeMonth": 1030,
-    "timeYear": 1033,
+    "timeDay": 1116,
+    "timeWeek": 1071,
+    "timeMonth": 1029,
+    "timeYear": 1035,
     "dailyMinutesDown": {
       "2025-12-05": 20,
       "2026-06-03": 177,
@@ -835,10 +835,10 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
     "time": 695,
-    "timeDay": 996,
-    "timeWeek": 629,
-    "timeMonth": 625,
-    "timeYear": 639,
+    "timeDay": 600,
+    "timeWeek": 576,
+    "timeMonth": 631,
+    "timeYear": 640,
     "dailyMinutesDown": {
       "2025-12-05": 20
     }
