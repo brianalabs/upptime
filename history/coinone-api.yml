@@ -1,7 +1,7 @@
 url: https://api.coinone.co.kr/ticker?currency=all
 status: up
 code: 200
-responseTime: 420
-lastUpdated: 2026-11-30T03:52:43.308Z
+responseTime: 824
+lastUpdated: 2026-12-01T11:23:35.469Z
 startTime: 2021-10-03T03:48:56.000Z
 generator: Upptime <https://github.com/upptime/upptime>
